@@ -1,4 +1,3 @@
 = Project Scavenger (name still work in progress) Wiki
 
-
-
+https://github.com/Ramy-0/godot_project_scavenger/wiki/Enemy-Simple-Post-Dev-Doc[Enemy Simple]
