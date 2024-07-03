@@ -1,0 +1,35 @@
+# Introduction
+Enemy simple is as the name suggests a simple enemy, it is not made to be modular or scalable, it is made to be done in a minimal viable product state, and to serve as a future reference when I need to make a more modular enemies.
+
+# Parts
+## Scene Overview
+* Enemy Simple
+	* Collision Box
+	* Hit Box
+		* Collision Shape
+	* Hurt Box
+		* Collision Shape
+	* Sprite
+	* State Chart
+		* Root
+			* Idle State
+				* Idle 2 Chase Transition
+			* Chasing State
+				* Chase 2 Attack Transition
+			* Attacking State
+				* Attack 2 Chase Transition
+	* Chase Area
+		* Collision Shape
+	* Attack Area
+		* Collision Shape
+	* Navigation Agent
+	* Attack Pre Timer
+	* Attack Post Timer
+	* Health Bar
+
+## Explanation
+### Enemy Simple
+This the parent node, it *inherits Character Body 2D* and hold the code of **everything**.
+It has the collision layer *Enemy* and collision masks *World* , *Player* , *Enemy* , and *Bullets*. While It doesn't need the mask *Bullet*, I wanted to keep it in just in case. And finally it is in the group *Enemy*.
+### Collision Box
+This is a simple collision shape that acts as the physical body of the enemy, thus allowing it to interact with the world.
