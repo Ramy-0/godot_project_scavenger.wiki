@@ -33,3 +33,10 @@ This the parent node, it *inherits Character Body 2D* and hold the code of **eve
 It has the collision layer *Enemy* and collision masks *World* , *Player* , *Enemy* , and *Bullets*. While It doesn't need the mask *Bullet*, I wanted to keep it in just in case. And finally it is in the group *Enemy*.
 ### Collision Box
 This is a simple collision shape that acts as the physical body of the enemy, thus allowing it to interact with the world.
+It it in the *Collision Box* group - for no reason. 
+### Hit Box
+The hitbox is an *Area* that is disabled by default, and only get enable for a fraction of a second when the enemy attacks to hut the player if caught in it.
+It has no collision layer and the collision mask of *Player* only, and is in the group *Hit Box*.
+### Hurt Box
+The hurtbox is an *Area* that is slightly larger than the collision box, to give the player more leniency to the player aim.
+It has no collision layer and the collision mask of *Bullet* only, and is in the group *Hurt Box*.
