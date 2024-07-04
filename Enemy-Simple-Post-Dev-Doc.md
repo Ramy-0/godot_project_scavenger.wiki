@@ -40,3 +40,10 @@ It has no collision layer and the collision mask of *Player* only, and is in the
 ### Hurt Box
 The hurtbox is an *Area* that is slightly larger than the collision box, to give the player more leniency to the player aim.
 It has no collision layer and the collision mask of *Bullet* only, and is in the group *Hurt Box*.
+### State Chart
+The state chart is the brain of the enemy, it is responsible for telling it when to chance and when to attack.
+It has one compound state *Root*, which in turn has 3 atomic states; *Idle State*, *Chasing State*, and *Attacking State*, these 3 states each has one transition; *Idle 2 Chase Transition*, *Chase 2 Attack Transition*, and *Attack 2 Chase Transition* respectively.
+### Chase Area
+It is responsible for sending the event *player in sight* to the state chart.
+### Attack Area
+It is responsible for sending the event *player in attack range* to the state chart.
