@@ -1,3 +1,4 @@
+***as of 19/7/_24***
 ## Introduction
 The Status Effect Handler, is responsible for handling the status effect handler, positive and negative. 
 By itself the Status Effect Handler doesn't need any subnodes to function properly, but it has a horizontal box container that hold the icons to show the effects.
